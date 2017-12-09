@@ -1,6 +1,6 @@
-`/etc/nginx/sites-enabled/village-greens-coop.co.uk`
+/etc/nginx/sites-enabled/village-greens-coop.co.uk
 
-`server {
+    server {
 	client_max_body_size 40M;
 	listen 80;
 	listen [::]:80 ipv6only=on;
@@ -19,4 +19,4 @@
 
 		return 301 https://members.village-greens-coop.co.uk$request_uri;
 	}
-}`
+    }
