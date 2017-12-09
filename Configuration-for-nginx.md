@@ -1,8 +1,8 @@
-/etc/nginx/sites-enabled/village-greens-coop.co.uk
+`/etc/nginx/sites-enabled/village-greens-coop.co.uk`
 
-``server {
-``	client_max_body_size 40M;
-``	listen 80;
+`server {
+	client_max_body_size 40M;
+	listen 80;
 	listen [::]:80 ipv6only=on;
 
 	server_name prestwich-village-greens.uk www.prestwich-village-greens.uk members.village-greens-coop.co.uk;
@@ -19,4 +19,4 @@
 
 		return 301 https://members.village-greens-coop.co.uk$request_uri;
 	}
-}
+}`
